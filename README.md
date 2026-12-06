@@ -4,18 +4,22 @@ Software de automatización y operación de radio para Windows de 64 bits.
 
 ## Descargar MusicIA-Radio
 
-**Versión 9.2.1 · 6 de diciembre de 2026**
+**Versión 9.2.2 · 6 de diciembre de 2026**
 
 | Archivo | Descarga |
 |---|---|
-| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.1/MusicIA-Radio-9.2.1-Instalador-Windows-x64.exe) |
-| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.1/MusicIA-Radio-9.2.1.exe) |
-| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.1/MusicIA-Radio-9.2.1-Manual.pdf) |
-| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.1/SHA256SUMS.txt) |
+| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2-Instalador-Windows-x64.exe) |
+| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2.exe) |
+| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2-Manual.pdf) |
+| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/SHA256SUMS.txt) |
 
 [**Última versión disponible**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/latest) · [Todas las versiones](https://github.com/ABADINO2025/MusicIA-Descargas/releases)
 
 No es necesario iniciar sesión en GitHub para descargar los archivos públicos.
+
+## Actualizaciones automáticas
+
+Desde MusicIA-Radio 9.2.2, el menú **Actualizaciones** consulta este repositorio al iniciar y cada 15 minutos. Descarga en segundo plano el instalador oficial de las nuevas versiones estables, verifica su tamaño y SHA-256 y permite abrirlo después de cerrar la aplicación. No se necesita una cuenta ni una clave API de GitHub.
 
 ## Sobre MusicIA-Radio
 
