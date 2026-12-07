@@ -4,14 +4,16 @@ Software de automatización y operación de radio para Windows de 64 bits.
 
 ## Descargar MusicIA-Radio
 
-**Versión 9.2.2 · 6 de diciembre de 2026**
+**Versión 9.2.3 · 7 de diciembre de 2026**
+
+Novedad: ayuda contextual activable con el botón **?** junto a Vista compacta. La preferencia se conserva al reiniciar.
 
 | Archivo | Descarga |
 |---|---|
-| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2-Instalador-Windows-x64.exe) |
-| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2.exe) |
-| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/MusicIA-Radio-9.2.2-Manual.pdf) |
-| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.2/SHA256SUMS.txt) |
+| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.3/MusicIA-Radio-9.2.3-Instalador-Windows-x64.exe) |
+| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.3/MusicIA-Radio-9.2.3.exe) |
+| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.3/MusicIA-Radio-9.2.3-Manual.pdf) |
+| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.3/SHA256SUMS.txt) |
 
 [**Última versión disponible**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/latest) · [Todas las versiones](https://github.com/ABADINO2025/MusicIA-Descargas/releases)
 
