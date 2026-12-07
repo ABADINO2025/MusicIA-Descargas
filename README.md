@@ -4,16 +4,16 @@ Software de automatización y operación de radio para Windows de 64 bits.
 
 ## Descargar MusicIA-Radio
 
-**Versión 9.2.7 · 7 de diciembre de 2026**
+**Versión 9.2.8 · 7 de diciembre de 2026**
 
-Novedades: pisador independiente con icono de locutor, atenuación musical configurable sin activar el micrófono, arrastre de audios desde Carpeta Radio a la cartuchera y paneles internos unificados.
+Novedades: pisador cuadrado entre AHORA y PRÓXIMO/ANTERIOR, tiempos de bajada y subida configurables, reloj compacto y LED de actualizaciones.
 
 | Archivo | Descarga |
 |---|---|
-| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.7/MusicIA-Radio-9.2.7-Instalador-Windows-x64.exe) |
-| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.7/MusicIA-Radio-9.2.7.exe) |
-| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.7/MusicIA-Radio-9.2.7-Manual.pdf) |
-| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.7/SHA256SUMS.txt) |
+| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8-Instalador-Windows-x64.exe) |
+| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8.exe) |
+| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8-Manual.pdf) |
+| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/SHA256SUMS.txt) |
 
 [**Última versión disponible**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/latest) · [Todas las versiones](https://github.com/ABADINO2025/MusicIA-Descargas/releases)
 
