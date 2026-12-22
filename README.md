@@ -4,20 +4,24 @@ Software de automatización y operación de radio para Windows de 64 bits.
 
 ## Descargar MusicIA-Radio
 
-**Versión 9.2.8 · 7 de diciembre de 2026**
+[**⬇️ Descargar última versión estable (Windows x64)**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/latest)
 
-Novedades: pisador cuadrado entre AHORA y PRÓXIMO/ANTERIOR, tiempos de bajada y subida configurables, reloj compacto y LED de actualizaciones.
+Este enlace se actualiza automáticamente con cada nueva versión estable. En la sección **Assets (Archivos)** encontrarás:
 
-| Archivo | Descarga |
-|---|---|
-| Instalador Windows x64 | [Descargar instalador](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8-Instalador-Windows-x64.exe) |
-| Versión portable | [Descargar ejecutable](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8.exe) |
-| Manual de usuario | [Descargar PDF](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/MusicIA-Radio-9.2.8-Manual.pdf) |
-| Verificación de integridad | [SHA256SUMS.txt](https://github.com/ABADINO2025/MusicIA-Descargas/releases/download/v9.2.8/SHA256SUMS.txt) |
+- Instalador para Windows de 64 bits.
+- Versión portable.
+- Manual de usuario en PDF.
+- Archivo de comprobación de integridad `SHA256SUMS.txt`.
 
-[**Última versión disponible**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/latest) · [Todas las versiones](https://github.com/ABADINO2025/MusicIA-Descargas/releases)
+[**Todas las versiones**](https://github.com/ABADINO2025/MusicIA-Descargas/releases)
 
 No es necesario iniciar sesión en GitHub para descargar los archivos públicos.
+
+## MusicIA-Radio Legacy · Windows 7 SP1 x64
+
+[**Descargar Legacy 9.2.18 RC1 (versión de prueba)**](https://github.com/ABADINO2025/MusicIA-Descargas/releases/tag/legacy-v9.2.18-win7sp1-rc1)
+
+Edición independiente para Windows 7 SP1 de 64 bits. No sustituye a la versión estable. Pendiente de validación en Windows 7 SP1.
 
 ## Actualizaciones automáticas
 
